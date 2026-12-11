@@ -259,6 +259,10 @@ See [SECURITY.md](SECURITY.md). The package uses local browser storage and does 
 
 Released under the [MIT License](LICENSE).
 
+## Maintainer
+
+[Ruger Flores](https://github.com/RugerDiv) maintains this project.
+
 ## Keywords
 
 Claude dashboard theme, Claude UI theme, Claude Code dashboard, custom dashboard themes, dark mode CSS, glassmorphism dashboard, JavaScript theme switcher, CSS custom properties, browser theme pack, accessible UI theme.
