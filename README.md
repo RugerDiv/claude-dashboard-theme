@@ -1,69 +1,61 @@
+<div align="center">
+
+<img src="assets/theme-preview.png" alt="Claude Dashboard Theme preview" width="100%">
+
 # Claude Dashboard Theme
 
-A theme pack for Claude dashboard interfaces with 20 selectable themes, text sizing, font choices, and a panel-hiding mode.
+**Twenty themes. One dashboard. Your look.**
 
-## Included themes
+A theme pack for Claude dashboard interfaces with animated backgrounds, readable glass panels, adjustable text, and a settings panel that saves choices on the device.
 
-- Black hole
-- Gargantua
-- Nebula
-- Andromeda
-- Hyperspace
-- Synthwave
-- Vaporwave
-- Aurora
-- Borealis
-- Deep sea
-- Magma
-- Winter
-- Sakura
-- Fireflies
-- Matrix
-- Amber terminal
-- Netrunner
-- Paper
-- Classic glass
-- System
+[![License: MIT](https://img.shields.io/badge/license-MIT-ffffff?style=for-the-badge&labelColor=111111)](LICENSE)
+[![Themes](https://img.shields.io/badge/themes-20-8b5cf6?style=for-the-badge&labelColor=111111)](#themes)
+[![CSS](https://img.shields.io/badge/css-custom_properties-38bdf8?style=for-the-badge&labelColor=111111)](themes.css)
 
-## Files
+</div>
 
-- `themes.css` contains the visual tokens and theme previews.
-- `themes.js` registers the themes and provides the settings UI.
+## Themes
 
-## Use
+| | | |
+|---|---|---|
+| Black hole | Gargantua | Nebula |
+| Andromeda | Hyperspace | Synthwave |
+| Vaporwave | Aurora | Borealis |
+| Deep sea | Magma | Winter |
+| Sakura | Fireflies | Matrix |
+| Amber terminal | Netrunner | Paper |
+| Classic glass | System | |
 
-Load `themes.css` after your dashboard's base CSS:
+Every theme includes a matching settings preview and uses the same CSS variables, so adding another theme does not require changing dashboard components.
+
+## Use it
+
+Load the stylesheet after your dashboard's base styles:
 
 ```html
 <link rel="stylesheet" href="./themes.css">
 <script src="./themes.js" defer></script>
 ```
 
-The script exposes `window.OrchTheme`. Call `OrchTheme.build(host)` with a container element to render the settings panel.
+Render the settings panel in a container:
 
 ```js
-OrchTheme.build(document.querySelector("#theme-settings"));
+window.OrchTheme.build(document.querySelector("#theme-settings"));
 ```
 
-The selected theme is saved in `localStorage` under `orch-theme`.
+The selected theme is stored locally as `orch-theme`. The pack also includes text-size controls, font choices, backdrop animation controls, and a panel-hiding mode.
 
-## Requirements
+## Files
 
-The host interface should define the CSS variables used by the theme pack, including:
+- [`themes.css`](themes.css): theme tokens, layouts, previews, and responsive controls.
+- [`themes.js`](themes.js): theme registry, settings UI, and local persistence.
 
-- `--bg`
-- `--surface`
-- `--surface-2`
-- `--text`
-- `--text-2`
-- `--line`
-- `--accent`
-- `--accent-fill`
-- `--on-accent`
-- `--term-bg`
+## Host requirements
 
-The theme pack also expects the host dashboard to provide the `.app`, `.toast`, `.tm`, `.card`, `.sk-btn`, and `.view-head` component classes.
+The dashboard should provide the CSS variables used by the pack, including `--bg`, `--surface`, `--surface-2`, `--text`, `--text-2`, `--line`, `--accent`, `--accent-fill`, `--on-accent`, and `--term-bg`.
+
+The settings UI expects the host's existing `.app`, `.toast`, `.tm`, `.card`, `.sk-btn`, and `.view-head` classes.
 
 ## License
 
-MIT
+Released under the [MIT License](LICENSE).
