@@ -10,7 +10,7 @@ themes = [
     ("SYNTHWAVE", "#0c0220", "#ff55a9"),
     ("AURORA", "#031219", "#45edbf"),
     ("MATRIX", "#000a03", "#00ef82"),
-    ("PAPER", "#f4efe4", "#8a3b12"),
+    ("LUNAR", "#090d20", "#cad6ff"),
 ]
 
 img = Image.new("RGB", (W, H), "#09090d")

@@ -23,6 +23,7 @@
     { id: "amber", name: "Amber terminal", note: "Orange phosphor code rain, like an old monitor." },
     { id: "netrunner", name: "Netrunner", note: "Electric blue code rain on near-black." },
     { id: "paper", name: "Paper", note: "A warm light theme with no animation, easy in daylight." },
+    { id: "lunar", name: "Lunar", note: "Cool silver light across a deep indigo night." },
     { id: "system", name: "Classic glass", note: "The original look: follows your device light or dark." },
   ];
   const SIZES = [["s", "Small"], ["m", "Default"], ["l", "Large"], ["xl", "Extra large"]];

@@ -119,9 +119,10 @@ html[data-theme="sakura"] { --th-bg: #12060f; --th-text: #ffeef5; --th-text2: #d
 html[data-theme="fireflies"] { --th-bg: #02100a; --th-text: #ecffe4; --th-text2: #9fcaa0; --th-accent: #c4ff6a; --th-fill: #c4ff6a; --th-on: #0a1a02; --th-glow: #b6ff4a; }
 html[data-theme="amber"] { --th-bg: #0c0700; --th-text: #ffe9bd; --th-text2: #cf9f4a; --th-accent: #ffb000; --th-fill: #ffb000; --th-on: #1a0f00; --th-glow: #ff9d00; --font-sans: var(--font-mono); --radius-1: 4px; --radius-2: 6px; --radius-3: 8px; }
 html[data-theme="netrunner"] { --th-bg: #01040e; --th-text: #dff0ff; --th-text2: #86b2dc; --th-accent: #4db8ff; --th-fill: #4db8ff; --th-on: #021426; --th-glow: #3caaff; --font-sans: var(--font-mono); --radius-1: 4px; --radius-2: 6px; --radius-3: 8px; }
+html[data-theme="lunar"] { --th-bg: #090d20; --th-text: #f1f4ff; --th-text2: #adb8d7; --th-accent: #cad6ff; --th-fill: #aabaff; --th-on: #11182f; --th-glow: #b8c5ff; }
 
 html[data-theme="gargantua"], html[data-theme="andromeda"], html[data-theme="hyperspace"], html[data-theme="vaporwave"], html[data-theme="borealis"], html[data-theme="deepsea"],
-html[data-theme="magma"], html[data-theme="winter"], html[data-theme="sakura"], html[data-theme="fireflies"], html[data-theme="amber"], html[data-theme="netrunner"] {
+html[data-theme="magma"], html[data-theme="winter"], html[data-theme="sakura"], html[data-theme="fireflies"], html[data-theme="amber"], html[data-theme="netrunner"], html[data-theme="lunar"] {
   --bg: var(--th-bg);
   --surface-solid: color-mix(in srgb, var(--th-bg) 90%, var(--th-text));
   --surface-2-solid: color-mix(in srgb, var(--th-bg) 83%, var(--th-text));
@@ -168,6 +169,7 @@ html[data-theme="paper"] .bg-canvas { display: none; }
 .th-prev[data-th="fireflies"] { background: radial-gradient(circle at 25% 40%, #d6ff7a 0 2px, rgba(196, 255, 106, 0.3) 3px, transparent 7px), radial-gradient(circle at 62% 60%, #d6ff7a 0 2px, rgba(196, 255, 106, 0.3) 3px, transparent 7px), radial-gradient(circle at 80% 30%, #d6ff7a 0 2px, rgba(196, 255, 106, 0.3) 3px, transparent 7px), linear-gradient(180deg, #02100a, #052418); }
 .th-prev[data-th="amber"] { background: repeating-linear-gradient(90deg, rgba(255, 176, 0, 0.6) 0 2px, transparent 2px 9px), linear-gradient(180deg, rgba(12, 7, 0, 0), #0c0700 90%), #0c0700; }
 .th-prev[data-th="netrunner"] { background: repeating-linear-gradient(90deg, rgba(77, 184, 255, 0.6) 0 2px, transparent 2px 9px), linear-gradient(180deg, rgba(1, 4, 14, 0), #01040e 90%), #01040e; }
+.th-prev[data-th="lunar"] { background: radial-gradient(circle at 68% 34%, #e8edff 0 13px, #aabaff 14px, rgba(80, 96, 176, 0.45) 28px, transparent 58px), linear-gradient(145deg, #090d20, #161d3d); }
 .th-prev[data-th="paper"] { background: radial-gradient(60px 36px at 20% 20%, rgba(160, 90, 40, 0.25), transparent 70%), repeating-linear-gradient(0deg, transparent 0 9px, rgba(60, 40, 20, 0.12) 9px 10px), #f4efe4; }
 /* themed backdrops stay readable through the glass: far less blur than the classic look */
 html[data-theme]:not([data-theme="system"]):not([data-theme="paper"]) :is(.tm-shell, .tm-panel, .tm-cmdbar, .tm-bar, .tm-form) { -webkit-backdrop-filter: blur(4px) saturate(1.2); backdrop-filter: blur(4px) saturate(1.2); }
